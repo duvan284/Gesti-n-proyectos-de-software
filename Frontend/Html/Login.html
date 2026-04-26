@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="icon" type="image/x-icon" href="../favicon/rastreo.ico">
+    <link rel="stylesheet" href="../Styles/login.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Sistema Aspirantes IA</h2>
+        <h3>Iniciar Sesión</h3>
+
+        <form action="/login" method="POST">
+            <input type="email" name="email" placeholder="correo@email.com" required>
+            <input type="password" name="password" placeholder="Contraseña" required>
+
+            <button type="submit" class="btn-login">Ingresar</button>
+        </form>
+
+        <!-- BOTÓN VOLVER -->
+        <button class="btn-back" onclick="location.href='../Index.html'">
+            ⬅ Volver al inicio
+        </button>
+
+        <!-- LINK REGISTRO -->
+        <div class="links">
+            ¿No tienes cuenta?
+            <a href="../Html/Registro_Usuario.html">Regístrate</a>
+        </div>
+    </div>
+
+</body>
+
+</html>
